@@ -1,5 +1,5 @@
 
-<table>
+<table align="center">
 <tr>
 <td width="40%" align="center" valign="middle">
 <img src="one-piece-pixel.gif" width="250">
@@ -22,4 +22,3 @@
 </td>
 </tr>
 </table>
-
