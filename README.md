@@ -8,7 +8,7 @@
 <td width="60%" align="center" valign="middle">
 
 <a href="https://fluffle.cc/meteorstorm">
-<img src="Add%20a%20heading%20%281%29.png" width="250">
+<img src="Add a heading (1).png" width="250">
 </a>
 
 <p>
