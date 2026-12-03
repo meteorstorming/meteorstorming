@@ -2,7 +2,7 @@
 <table align="center">
 <tr>
 <td width="40%" align="center" valign="middle">
-<img src="one-piece-pixel.gif" width="250">
+<img src="e3f377864b1e542ee140bc6fb7f516a9.jpg" width="250">
 </td>
 
 <td width="60%" align="center" valign="middle">
