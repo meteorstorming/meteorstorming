@@ -14,7 +14,7 @@
 </a>
 
   <a href="https://fluffle.cc/meteorstorm">
-<img src="Add a heading (3).png" width="300">
+<img src="Add a heading (3).png" width="400">
 </a>
 </p>
 
