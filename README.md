@@ -1,13 +1,12 @@
 <p align="center">
   <img src="one-piece-fan-letter (1).gif" width="350"/><br>
 <p align="center">
-<p align="center">
-  <span style="font-size: 12px; color: #2448ff;">
+  <sub>
     <a href="https://meteorstorm.atabook.org/">αƚα</a> ⑅
     <a href="https://guns.lol/detectivemisora">guns</a> ⑅
     <a href="https://fluffle.cc/meteorstorm">.cc</a> ⑅
     <a href="https://navigatornami.straw.page/">straw</a>
-  </span>
+  </sub>
 </p>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
