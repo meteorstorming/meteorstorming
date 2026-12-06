@@ -9,7 +9,7 @@
 <p align="center">
   <img src="one-piece-fan-letter (1).gif" width="350"/><br>
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=900&size=15&color=FF8C00&center=true&vCenter=true&width=650&height=25&lines=%22I+hope+you+continue+to+have+wonderful+adventures!%22" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Playwrite+Australia&weight=900&size=17&letterSpacing=-2.5px&pause=1000&color=FF8C00&center=true&repeat=false&width=650&height=45&lines=%22+I+hope+you+continue+to+have+wonderful+adventures!+%22" alt="Typing SVG" /></a>
 </p>
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
