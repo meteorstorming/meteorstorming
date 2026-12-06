@@ -16,5 +16,5 @@
 </tr>
 </table>
 <p align="center">
-  listen to w.d.y.w.f.m? ♡
+  listen to w.d.y.w.f.m ♡
 </p>
