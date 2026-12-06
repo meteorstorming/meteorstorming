@@ -1,6 +1,9 @@
 <p align="center">
   <img src="one-piece-fan-letter (1).gif" width="350"/><br>
 <p align="center">
+  <span style="color: #FF8C00;"><b>I hope you continue to have wonderful adventures!</b></span>
+</p>
+<p align="center">
   <sub>
     <a href="https://meteorstorm.atabook.org/">αƚα</a> ⑅
     <a href="https://guns.lol/detectivemisora">guns</a> ⑅
