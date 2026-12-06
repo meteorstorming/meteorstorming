@@ -1,11 +1,6 @@
-
-<div align="center">
-
 <table>
 <tr>
 <td align="center" valign="middle" width="50%">
-
-<br>
 
 <sub>
 <a href="https://meteorstorm.atabook.org/">αƚα</a> ⑅
@@ -14,7 +9,7 @@
 <a href="https://navigatornami.straw.page/">straw</a>
 </sub>
 
-<br><br>
+<br>
 
 <img src="one-piece-fan-letter%20(1).gif" width="350">
 
@@ -32,7 +27,4 @@
 </td>
 </tr>
 </table>
-
-</div>
-
 
