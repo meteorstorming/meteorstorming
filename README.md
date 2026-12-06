@@ -28,10 +28,4 @@
 </td>
 </tr>
 </table>
-
-<br>
-
-<p align="center">
-  <img src="one-piece-fan-letter-one-piece.gif" width="250">
-</p>
 </div>
