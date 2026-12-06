@@ -1,7 +1,7 @@
 <p align="center">
   <img src="one-piece-fan-letter (1).gif" width="350"/><br>
 <p align="center">
-  <span style="color: #FF8C00;"><b>I hope you continue to have wonderful adventures!</b></span>
+  <img src="https://readme-typing-svg.demolab.com?font=Arial&weight=700&size=16&pause=1000&color=FF8C00&center=true&vCenter=true&width=600&lines=I+hope+you+continue+to+have+wonderful+adventures!" />
 </p>
 <p align="center">
   <sub>
