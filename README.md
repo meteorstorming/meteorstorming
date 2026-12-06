@@ -1,3 +1,4 @@
+<div align="center">
 <table>
 <tr>
 <td align="center" valign="middle" width="50%">
@@ -27,4 +28,4 @@
 </td>
 </tr>
 </table>
-
+</div>
