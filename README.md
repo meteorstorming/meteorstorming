@@ -5,6 +5,8 @@
 <tr>
 <td align="center" valign="middle" width="50%">
 
+<br>
+
 <sub>
 <a href="https://meteorstorm.atabook.org/">αƚα</a> ⑅
 <a href="https://guns.lol/detectivemisora">guns</a> ⑅
@@ -32,6 +34,5 @@
 </table>
 
 </div>
-
 
 
