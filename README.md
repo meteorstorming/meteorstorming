@@ -12,7 +12,14 @@
 
 <hr width="85%">
 
-<strong> sam . &nbsp; &nbsp; she / her 𖹭 ֶָ֢ </strong> <br> hey
+<div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
+
+
+ -> !~ ♡ sam~!  ࿐༘ &nbsp; <b> 𓏼 </b> &nbsp; bengali &nbsp; aromantic <-
+-> she<b>her</b> <-
+
+<div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
+
 
 </td>
 </tr>
