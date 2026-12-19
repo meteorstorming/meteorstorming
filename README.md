@@ -16,6 +16,10 @@
 
 <sub> hiya !! </sub>
 
+<br>
+
+<sub> I'd rather you call me by sam instead of winter / march. those are just nicknames I use online !! I do much better in groups, one - on - one convos freak me out a bit. I can be very awkward & not very chatty on top of that. I'm open to new friends, just be mindful..  </sub>
+
 <div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
 
 
