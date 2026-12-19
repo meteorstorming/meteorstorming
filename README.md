@@ -4,7 +4,7 @@
 <td align="center" valign="middle" width="50%">
 
 <sub>
-<a href="https://fluffle.cc/meteorstorm">links</a> ⑅
+<a href="https://fluffle.cc/meteorstorm">links</a>
 </sub>
 
 <br>
