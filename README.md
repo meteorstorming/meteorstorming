@@ -12,7 +12,7 @@
 
 <hr width="85%">
 
-<strong>ABOUT ME</strong> <br> Your bio goes here!
+<strong>ABOUT ME</strong> <br> hey
 
 </td>
 </tr>
