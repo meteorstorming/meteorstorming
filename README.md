@@ -18,7 +18,7 @@
 
 <sub> I'd rather you call me by sam instead of winter / march. those are just nicknames I use online !! I do much better in groups, one - on - one convos freak me out a bit. I can be very awkward & not very chatty on top of that. I'm open to new friends, 𝗷𝘂𝘀𝘁 𝗯𝗲 𝗺𝗶𝗻𝗱𝗳𝘂𝗹..  </sub>
 
-<sub> I also don't text people much. I compensate by spending time with people instead .. sorry </sub> <img src="297339kvyfzz9d8q.gif" width="20">
+<sub> I also don't text people much. I compensate by spending time with people instead .. sorry </sub> <img src="297339kvyfzz9d8q.gif" width="40">
 
 <div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
 
