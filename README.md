@@ -19,8 +19,7 @@
 
 </td>
 <td valign="top">
-
-wip
+I'd rather you call me sam instead of winter !! 
 </td>
 </tr>
 </table>
