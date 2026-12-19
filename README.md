@@ -12,7 +12,7 @@
 
 <hr width="85%">
 
-<strong> sam . she / her 𖹭 ֶָ֢ </strong> <br> hey
+<strong> sam . &nbsp; &nbsp; she / her 𖹭 ֶָ֢ </strong> <br> hey
 
 </td>
 </tr>
