@@ -14,9 +14,7 @@
 
 <div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
 
-
- -> !~ ♡ sam~!  ࿐༘ &nbsp; <b> 𓏼 </b> &nbsp; bengali &nbsp; aromantic <-
--> she<b>her</b> <-
+<sub> hiya !! </sub>
 
 <div style="display: inline-block; vertical-align: middle; margin-right: 10px;">
 
