@@ -12,12 +12,9 @@
 
 <br>
 
-<img src="one-piece-fan-letter%20(1).gif" width="350">
+<img src="446b818528118589d7e3ca0bb77d2659.gif" width="350">
 
 <br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Arial&weight=900&size=15&color=FF8C00&center=true&vCenter=true&width=400&height=20&lines=%22I+hope+you+continue+to+have+wonderful+adventures!%22">
-
 
 </td>
 </tr>
