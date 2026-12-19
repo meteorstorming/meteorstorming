@@ -1,11 +1,11 @@
+<div align="center">
 <table>
 <tr>
-<td valign="top" width="50%">
-
-wip
-
-</td>
 <td align="center" valign="middle" width="50%">
+
+<table>
+<tr>
+<td align="center" valign="middle">
 
 <sub>
 <a href="https://fluffle.cc/meteorstorm">links</a>
@@ -18,5 +18,14 @@ wip
 <br>
 
 </td>
+<td valign="top">
+
+wip
+</td>
 </tr>
 </table>
+
+</td>
+</tr>
+</table>
+</div>
