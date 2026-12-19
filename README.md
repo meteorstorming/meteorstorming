@@ -1,7 +1,7 @@
-<div align="center">
+<div style="float: right; margin: 0 0 16px 24px;">
 <table>
 <tr>
-<td align="center" valign="middle" width="50%">
+<td align="center" valign="middle">
 
 <sub>
 <a href="https://fluffle.cc/meteorstorm">links</a>
@@ -18,3 +18,6 @@
 </table>
 </div>
 
+wip
+
+<div style="clear: both;"></div>
