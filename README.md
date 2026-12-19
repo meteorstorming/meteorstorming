@@ -12,7 +12,7 @@
 
 <hr width="85%">
 
-<strong>A̲b̲o̲u̲t̲ ̲m̲e̲</strong> <br> hey
+<strong> sam . she / her 𖹭 ֶָ֢ </strong> <br> hey
 
 </td>
 </tr>
