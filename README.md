@@ -12,7 +12,7 @@
 
 <hr width="85%">
 
-<strong>ABOUT ME</strong> <br> hey
+<strong>A̲b̲o̲u̲t̲ ̲m̲e̲</strong> <br> hey
 
 </td>
 </tr>
