@@ -18,3 +18,8 @@
 </tr>
 </table>
 </div>
+
+<details>
+  <summary></summary>
+  <img src="https://files.catbox.moe/bf3bzh.gif">
+</details>
