@@ -22,5 +22,6 @@
 <details>
   <summary></summary>
   <img src="https://files.catbox.moe/bf3bzh.gif">
+  <sub> I REALLY hate when people make assumptions of me. Please, if you have something negative to say about me, say it to my face. I'll probably understand. </sub>
 </details>
 </div>
